@@ -36,4 +36,4 @@ GET http://localhost:8080/avaliacoes/missoes/1
 
 ## Prints
 
-As capturas estão na pasta `prints`.
+As capturas ou `prints` estão no arquivo word. 
